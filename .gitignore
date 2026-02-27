@@ -1,0 +1,13 @@
+# Virtual folder (the .work extension)
+.work/
+venv/
+env/
+
+# PostgreSQL database configuration and keys (for security)
+.env
+
+# Temporary Python files
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
